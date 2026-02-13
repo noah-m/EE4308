@@ -19,9 +19,9 @@ controller_server:
 
     FollowPath:
       plugin: "ee4308::turtle::Controller"
-      desired_linear_vel: 0.2
-      desired_lookahead_dist: 0.4
-      max_angular_vel: 1.0
+      desired_linear_vel: 0.20 #0.2
+      desired_lookahead_dist: 0.4 #0.4 is default
+      max_angular_vel: 1.0 # 1.0
       max_linear_vel: 0.22
       xy_goal_thres: 0.05
       yaw_goal_thres: 0.25
